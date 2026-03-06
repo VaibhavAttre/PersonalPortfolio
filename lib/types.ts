@@ -5,7 +5,8 @@ export type ProjectCategory =
   | "ml-systems"
   | "research"
   | "hackathon"
-  | "full-stack";
+  | "full-stack"
+  | "game-development";
 
 export type ProjectStatus = "active" | "shipped" | "research" | "archived";
 

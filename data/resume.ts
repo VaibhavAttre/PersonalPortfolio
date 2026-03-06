@@ -6,19 +6,22 @@ export const resumeData: ResumeData = {
   education: {
     school: "University of California, Irvine",
     degree: "B.S. Computer Science",
-    location: "Irvine, CA",
-    graduation: "Expected March 2027",
+    location: "Redmond, WA",
+    graduation: "Expected March - June 2027",
     gpa: "3.707",
     coursework: [
       "Operating Systems",
       "Computer Architecture",
       "Data Structures & Algorithms",
       "System Design",
-      "Machine Learning",
+      "Machine Learning & AI",
+      "Embedded Systems",
+      "Networking",
+      "Parallel and Distributed Computing", 
     ],
   },
   skills: [
-    { label: "Languages", items: ["C", "C++", "C#", "Java", "Python", "TypeScript", "Verilog"] },
+    { label: "Languages", items: ["C", "C++", "C#", "Java", "Python", "TypeScript", "Verilog", "Assembly"] },
     {
       label: "AI / Inference",
       items: ["PyTorch", "TorchScript", "YOLO", "Gemini API", "latency analysis", "memory layout", "data movement"],
