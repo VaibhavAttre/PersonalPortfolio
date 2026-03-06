@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#071016"/>
+  <rect x="60" y="60" width="1080" height="680" stroke="#1A313B"/>
+  <text x="90" y="120" fill="#8FE3FF" font-family="monospace" font-size="24">sentinelq // edge telemetry fabric</text>
+  <rect x="100" y="200" width="180" height="100" stroke="#69F0C8"/>
+  <rect x="360" y="200" width="180" height="100" stroke="#69F0C8"/>
+  <rect x="620" y="200" width="180" height="100" stroke="#92B4FF"/>
+  <rect x="880" y="200" width="180" height="100" stroke="#FFC56B"/>
+  <text x="130" y="255" fill="#D8E7E9" font-family="monospace" font-size="18">edge agent</text>
+  <text x="390" y="255" fill="#D8E7E9" font-family="monospace" font-size="18">site buffer</text>
+  <text x="665" y="255" fill="#D8E7E9" font-family="monospace" font-size="18">kafka</text>
+  <text x="905" y="255" fill="#D8E7E9" font-family="monospace" font-size="18">warehouse</text>
+  <line x1="280" y1="250" x2="360" y2="250" stroke="#1A313B" stroke-width="3"/>
+  <line x1="540" y1="250" x2="620" y2="250" stroke="#1A313B" stroke-width="3"/>
+  <line x1="800" y1="250" x2="880" y2="250" stroke="#1A313B" stroke-width="3"/>
+  <polyline points="120,560 240,510 320,520 420,430 530,450 620,390 730,410 860,330 1010,360" stroke="#69F0C8" stroke-width="4" fill="none"/>
+  <text x="90" y="640" fill="#D8E7E9" font-family="monospace" font-size="18">uplink compression: 41% saved    replay lag p99: 780ms</text>
+</svg>

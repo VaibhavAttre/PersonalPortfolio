@@ -1,0 +1,9 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#081014"/>
+  <rect x="60" y="60" width="1080" height="680" stroke="#1A313B"/>
+  <text x="90" y="120" fill="#69F0C8" font-family="monospace" font-size="24">fpga-scope // timing analyzer</text>
+  <rect x="90" y="170" width="1020" height="420" stroke="#1A313B"/>
+  <polyline points="130,250 230,250 230,200 340,200 340,330 470,330 470,220 620,220 620,310 730,310 730,180 870,180 870,350 1040,350" stroke="#8FE3FF" stroke-width="4" fill="none"/>
+  <polyline points="130,420 210,420 210,470 320,470 320,390 430,390 430,520 620,520 620,440 790,440 790,530 1040,530" stroke="#FFC56B" stroke-width="4" fill="none"/>
+  <text x="95" y="650" fill="#D8E7E9" font-family="monospace" font-size="18">capture depth: 64 MiB   trigger engine: edge|width|mask</text>
+</svg>
