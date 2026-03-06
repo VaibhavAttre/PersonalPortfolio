@@ -11,6 +11,10 @@ import { WorkstationChrome } from "@/components/workstation/workstation-chrome";
 export const metadata: Metadata = {
   title: "Vaibhav Attre // Systems Workstation",
   description: "Retro-futurist workstation portfolio for a low-level systems and ML infra engineer.",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
